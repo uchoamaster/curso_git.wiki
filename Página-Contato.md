@@ -1,3 +1,3 @@
 # Mini tutorial página contato
 
-[Retornar](https://github.com/uchoamaster/curso_git/wiki/Pagina-Login)
+[Retornar](https://github.com/uchoamaster/curso_git/wiki)
